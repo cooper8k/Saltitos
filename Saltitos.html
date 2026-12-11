@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saltitos</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KPGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZjliM2Q1Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYTQ3YmUyIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMTE2IiBmaWxsPSJ1cmwoI2cpIi8+CjxjaXJjbGUgY3g9IjcwIiBjeT0iMjUwIiByPSI5IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMzUiLz48Y2lyY2xlIGN4PSI1OCIgY3k9IjIwMCIgcj0iNyIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjI1Ii8+PGNpcmNsZSBjeD0iNzIiIGN5PSIxNTUiIHI9IjUiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xOCIvPgo8ZWxsaXBzZSBjeD0iMjUwIiBjeT0iNDMwIiByeD0iMTIwIiByeT0iMTYiIGZpbGw9IiM1YTJhNzgiIG9wYWNpdHk9Ii4yMiIvPgo8ZyBmaWxsPSIjZmZmIj4KPGVsbGlwc2UgY3g9IjI5NiIgY3k9IjExMiIgcng9IjI2IiByeT0iNzQiIHRyYW5zZm9ybT0icm90YXRlKC0xNCAyOTYgMTEyKSIvPgo8ZWxsaXBzZSBjeD0iMzUyIiBjeT0iMTIyIiByeD0iMjQiIHJ5PSI3MCIgdHJhbnNmb3JtPSJyb3RhdGUoMTYgMzUyIDEyMikiLz4KPGNpcmNsZSBjeD0iMTI2IiBjeT0iMzAwIiByPSIzNCIvPgo8ZWxsaXBzZSBjeD0iMjM2IiBjeT0iMzIyIiByeD0iMTE2IiByeT0iOTAiLz4KPGNpcmNsZSBjeD0iMzIyIiBjeT0iMjMyIiByPSI3MiIvPgo8ZWxsaXBzZSBjeD0iMTg2IiBjeT0iNDA0IiByeD0iNTAiIHJ5PSIxOCIvPgo8ZWxsaXBzZSBjeD0iMzA0IiBjeT0iNDAwIiByeD0iMzIiIHJ5PSIxNiIvPgo8L2c+CjxlbGxpcHNlIGN4PSIyOTYiIGN5PSIxMTYiIHJ4PSIxMSIgcnk9IjUyIiB0cmFuc2Zvcm09InJvdGF0ZSgtMTQgMjk2IDExNikiIGZpbGw9IiNmN2IyZDMiLz4KPGVsbGlwc2UgY3g9IjM1MiIgY3k9IjEyNiIgcng9IjEwIiByeT0iNDgiIHRyYW5zZm9ybT0icm90YXRlKDE2IDM1MiAxMjYpIiBmaWxsPSIjZjdiMmQzIi8+CjxjaXJjbGUgY3g9IjM0NiIgY3k9IjIyMiIgcj0iMTAiIGZpbGw9IiMzYjIzNDciLz48Y2lyY2xlIGN4PSIzNDkiIGN5PSIyMTgiIHI9IjMuNSIgZmlsbD0iI2ZmZiIvPgo8Y2lyY2xlIGN4PSIzNjQiIGN5PSIyNTIiIHI9IjEzIiBmaWxsPSIjZjdhM2M5IiBvcGFjaXR5PSIuODUiLz4KPGVsbGlwc2UgY3g9IjM5MCIgY3k9IjIzNCIgcng9IjgiIHJ5PSI2IiBmaWxsPSIjZTg1NTlhIi8+Cjwvc3ZnPgo=">
+<meta name="claude:search" content="Saltitos: prototipo de app móvil para registrar cada día, en una escala de nivel 1 a 10, cinco parámetros editables como estado de ánimo o energía. Tiene un calendario coloreado por promedio diario, un botón Hoy para el registro, resumen con barras, gráficos y estadísticas por semana, mes y año, y una mascota conejo que crece y gana ropa con la racha. Estilo cuaderno cuadriculado en rosa y lavanda, con ajustes de modo claro y oscuro, con un conejito que salta en la pantalla de carga; parecido a un mood tracker o diario de hábitos.">
+<script>
+window.SALT_TH={
+ lavanda:'#faf6ff,#15101c #fff,#1e1727 #ece0fa,#271c33 #ece2f7,#362a44 #c98ae0,#d9a6f2 #b48ce8,#b48ce8 #6b3d8c,#e2cbff #33224a,#efe6fa #7a6a8f,#b4a6c6',
+ rosado:'#fff7fb,#1a0f16 #fff,#23151e #f8dbe9,#311a28 #f5e0ea,#40283a #ec7fb3,#ff9cc9 #f29cc4,#f29cc4 #a23a74,#ffc6e0 #43203a,#f9e6f0 #846275,#c4a7b7',
+ celeste:'#f5fbff,#0e151b #fff,#141e26 #d6ecf9,#1a2a36 #dcebf5,#263845 #6fb6e6,#8fd0ff #82c6ee,#82c6ee #2f6d96,#bfe3fb #1d3346,#e5f2fb #5c7385,#a4b8c6',
+ menta:'#f5fcf8,#0e1713 #fff,#14201b #d3f0e2,#1a2d24 #d9efe4,#25392f #5fc49b,#86e0bb #86d6b6,#86d6b6 #2d7a5e,#bdf0da #1d3a2f,#e3f6ee #5b7a6c,#a3c0b3',
+ durazno:'#fff8f3,#1a120e #fff,#231915 #fbe1d1,#33221a #f6e3d7,#413027 #f0976b,#ffb38f #f6b089,#f6b089 #a8552e,#ffd2b8 #43261a,#faeae1 #8a6a5c,#c8ae9f',
+ amarillo:'#fffcf0,#17140b #fff,#201c10 #f6eabc,#2e2816 #f2e9c6,#3c3520 #e6be45,#f5d46e #efcf68,#efcf68 #8a6a12,#f6e2a0 #3b3215,#f8f1da #7d7154,#c2b896'};
+window.saltApply=(t,c)=>{const r=document.documentElement,p=(SALT_TH[c]||SALT_TH.lavanda).split(' ').map(x=>x.split(','));
+ ['bg','card','grid','line','red','heat','btn','ink','mut'].forEach((k,i)=>r.style.setProperty('--'+k,`light-dark(${p[i][0]},${p[i][1]})`));
+ r.style.setProperty('--btnI',`light-dark(#fff,${p[1][1]})`);
+ if(t==='light'||t==='dark')r.dataset.theme=t;else delete r.dataset.theme};
+try{const s=JSON.parse(localStorage.getItem('seguimiento-diario-v1'))||{};saltApply(s.theme,s.cal)}catch(e){}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cercano, personal, ordenado; un diario propio, no una planilla.
+   IDEA: la hoja de cuaderno cuadriculado verde donde se bocetó la app, con su margen rojo.
+   PICTURE: el calendario del mes, cada día teñido según su promedio; es la herramienta misma.
+   COLOUR+TYPE: papel rosado claro, cuadrícula lavanda, tinta ciruela, margen rosa; Caveat a mano para títulos, Nunito para el resto.
+   LAYOUT: columna de teléfono, barra inferior con 4 secciones, hojas que suben desde abajo. */
+:root{color-scheme:light dark;--bg:light-dark(#fff8fc,#17101c);--grid:light-dark(#f3dff0,#2a1c31);--ink:light-dark(#3b2347,#f3e8f7);--mut:light-dark(#7a6585,#b9a6c4);--card:light-dark(#ffffff,#1f1626);--line:light-dark(#efe0f2,#382a42);--red:light-dark(#e8559a,#ff86bd);--heat:light-dark(#9a5fd8,#c29bff);--btn:light-dark(#6b3d8c,#e7c9ff);--btnI:light-dark(#fff,#1f1626)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg) linear-gradient(var(--grid) 1px,transparent 1px) 0 0/100% 26px,var(--bg) linear-gradient(90deg,var(--grid) 1px,transparent 1px) 0 0/26px 100%;background-blend-mode:normal;color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Caveat,cursive;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid var(--heat);outline-offset:2px}
+.fig{position:relative;min-height:170px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.splash{position:fixed;inset:0;z-index:30;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 42%,color-mix(in srgb,var(--heat) 30%,var(--bg)),var(--bg) 68%);transition:opacity .5s,visibility .5s}
+.splash.out{opacity:0;visibility:hidden}
+.hopper{position:relative;width:160px;height:270px;display:flex;align-items:flex-end;justify-content:center}
+.bun{width:140px;height:auto;position:relative;z-index:1;transform-origin:50% 100%;animation:hop .9s cubic-bezier(.33,0,.4,1) infinite;filter:drop-shadow(0 2px 0 var(--heat)) drop-shadow(0 -2px 0 var(--heat)) drop-shadow(2px 0 0 var(--heat)) drop-shadow(-2px 0 0 var(--heat))}
+@keyframes hop{0%{transform:translateY(0) scale(1.1,.88)}18%{transform:translateY(0) scale(.94,1.08)}50%{transform:translateY(-90px) rotate(-8deg)}82%{transform:translateY(0)}100%{transform:translateY(0) scale(1.1,.88)}}
+.grow{position:relative;z-index:1;display:flex;align-items:flex-end;justify-content:center;transform-origin:50% 100%;animation:grow 2.6s cubic-bezier(.3,.6,.4,1) both}
+@keyframes grow{from{transform:scale(.42)}to{transform:scale(1)}}
+.shd{position:absolute;bottom:-8px;left:50%;width:120px;height:16px;margin-left:-60px;border-radius:50%;background:var(--btn);opacity:.22;animation:shd .9s cubic-bezier(.33,0,.4,1) infinite}
+@keyframes shd{50%{transform:scaleX(.5);opacity:.08}}
+.sname{font-size:62px;color:var(--ink);margin-top:22px}
+.ld{margin-top:14px;width:150px;height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.ld b{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--red),var(--heat));transform-origin:left;animation:ld 2.6s ease-out both}
+@keyframes ld{from{transform:scaleX(0)}}
+.hello{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;padding:24px 18px;background:var(--bg) linear-gradient(var(--grid) 1px,transparent 1px) 0 0/100% 26px}
+.hello[hidden]{display:none}
+.hbox{width:100%;max-width:400px;background:var(--card);border:1.5px solid var(--line);border-radius:24px;padding:28px 22px;box-shadow:0 6px 0 var(--red)}
+.hbox h2{font-size:52px}.hbox p{color:var(--mut);margin:6px 0 18px}
+.hbox label{display:block;font-weight:800;margin-bottom:6px}
+.nmi{width:100%;font:inherit;font-size:17px;min-height:50px;padding:10px 14px;border:1.5px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink)}
+.herr{color:var(--red);font-size:14px;margin:6px 0 0;min-height:1.4em}
+</style>
+<div class="splash" id="splash" aria-label="Cargando Saltitos" role="status">
+  <div class="hopper"><svg class="bun" viewBox="80 30 330 400" aria-hidden="true"><g fill="#fff"><ellipse cx="296" cy="112" rx="26" ry="74" transform="rotate(-14 296 112)"/><ellipse cx="352" cy="122" rx="24" ry="70" transform="rotate(16 352 122)"/><circle cx="126" cy="300" r="34"/><ellipse cx="236" cy="322" rx="116" ry="90"/><circle cx="322" cy="232" r="72"/><ellipse cx="186" cy="404" rx="50" ry="18"/><ellipse cx="304" cy="400" rx="32" ry="16"/></g><ellipse cx="296" cy="116" rx="11" ry="52" transform="rotate(-14 296 116)" fill="#f7b2d3"/><ellipse cx="352" cy="126" rx="10" ry="48" transform="rotate(16 352 126)" fill="#f7b2d3"/><circle cx="346" cy="222" r="10" fill="#3b2347"/><circle cx="349" cy="218" r="3.5" fill="#fff"/><circle cx="364" cy="252" r="13" fill="#f7a3c9" opacity=".85"/><ellipse cx="390" cy="234" rx="8" ry="6" fill="#e8559a"/></svg><i class="shd"></i></div>
+  <h1 class="sname">Saltitos</h1>
+  <div class="ld"><b></b></div>
+</div>
+<div class="hello" id="hello" hidden>
+  <form class="hbox" id="hf" novalidate>
+    <h2>¡Hola!</h2>
+    <p>Antes de empezar, cuéntanos un poco de ti.</p>
+    <label for="hn">¿Cómo quieres que te digan?</label>
+    <input class="nmi" id="hn" maxlength="24" autocomplete="given-name" placeholder="Tu nombre o apodo">
+    <p class="herr" id="herr"></p>
+    <button class="hoy" type="submit">Comenzar</button>
+  </form>
+</div>
+
+<style>
+.app{max-width:520px;margin:0 auto;min-height:100vh;padding:18px 16px 110px;background:color-mix(in srgb,var(--bg) 35%,transparent)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}
+.tr{display:flex;align-items:center;gap:8px;flex:none}
+.gear{display:grid;place-items:center;padding:0}.gear svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.top h1{font-size:44px}
+.top span{color:var(--mut);font-size:14px}
+.note{font-size:13px;color:var(--mut);margin:0 0 12px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:16px;margin-top:14px;box-shadow:0 2px 0 var(--line)}
+.mnav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.mnav h2{font-size:32px}
+.ib{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);font-size:20px}
+.ib:disabled{opacity:.35;cursor:default}
+.wk,.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.wk span{text-align:center;font-size:13px;font-weight:800;color:var(--mut)}
+.day{aspect-ratio:1;border:1.5px solid var(--line);border-radius:12px;background:color-mix(in srgb,var(--heat) var(--a,0%),var(--card));display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0;line-height:1.1}
+.day span{font-weight:800;font-size:15px}.day small{font-size:13px;opacity:.85}
+.day.hi{color:#2a1833}.day.today{border:2.5px solid var(--red)}.day:disabled{opacity:.4;cursor:default}
+.day.empty{visibility:hidden}
+.legend{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mut);margin-top:12px}
+.legend i{flex:1;height:10px;border-radius:6px;background:linear-gradient(90deg,var(--card),var(--heat));border:1px solid var(--line)}
+.hoy{display:block;width:100%;min-height:56px;margin-top:16px;border:0;border-radius:16px;background:var(--btn);color:var(--btnI);font-weight:800;font-size:18px;box-shadow:0 4px 0 var(--red)}
+.bar{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 2.2em;align-items:center;gap:10px;margin:10px 0}
+.bar span{font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.track{height:16px;border-radius:9px;background:var(--line);overflow:hidden}.track i{display:block;height:100%;border-radius:9px}
+.bar b{text-align:right;font-variant-numeric:tabular-nums}
+.empty-s{color:var(--mut);font-size:15px;margin:6px 0 0}
+.pet{display:flex;align-items:center;gap:14px;background:linear-gradient(135deg,color-mix(in srgb,var(--red) 16%,var(--card)),color-mix(in srgb,var(--heat) 24%,var(--card)))}
+.pet .stage{flex:none;width:132px;height:164px;display:flex;align-items:flex-end;justify-content:center;position:relative}
+.pet svg{height:auto;position:relative;z-index:1;transform-origin:50% 100%;filter:drop-shadow(0 2px 0 var(--heat)) drop-shadow(0 -2px 0 var(--heat)) drop-shadow(2px 0 0 var(--heat)) drop-shadow(-2px 0 0 var(--heat))}
+.pet .awake{animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-14px) rotate(-4deg)}}
+.pet .sleep{animation:br 3s ease-in-out infinite}@keyframes br{50%{transform:scale(1.03,.97)}}
+.pet .stage::after{content:'';position:absolute;bottom:-4px;width:80%;height:10px;border-radius:50%;background:var(--btn);opacity:.18}
+.pet h2{font-size:32px}.pet p{margin:2px 0 8px;font-size:15px}
+.pbar{height:10px;border-radius:6px;background:var(--line);overflow:hidden}.pbar i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--heat))}
+.pet small{display:block;color:var(--mut);font-size:13px;margin-top:6px}
+.toast{position:fixed;left:50%;top:16px;z-index:40;transform:translateX(-50%);background:var(--btn);color:var(--btnI);padding:12px 18px;border-radius:14px;font-weight:800;box-shadow:0 4px 0 var(--red);max-width:90vw;text-align:center;animation:tin .3s ease-out}
+@keyframes tin{from{transform:translate(-50%,-20px);opacity:0}}
+@media(max-width:360px){.pet .stage{width:104px}}
+</style>
+<div class="app">
+  <header class="top"><h1 id="vt">Calendario</h1><div class="tr"><span id="vs"></span><button class="ib gear" id="gear" aria-label="Ajustes"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></div></header>
+  <main id="view"><p class="note">Cargando…</p></main>
+</div>
+
+<style>
+.seg{display:flex;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:4px;gap:4px;margin-bottom:12px}
+.seg button{flex:1;min-height:40px;border:0;border-radius:10px;background:none;font-weight:800}
+.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnI)}
+.sws{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.sws button{display:flex;align-items:center;gap:8px;min-height:48px;padding:6px 10px;border:1.5px solid var(--line);border-radius:14px;background:var(--card);font-weight:700;font-size:15px}
+.sws i{width:24px;height:24px;border-radius:50%;flex:none}
+.sws button[aria-pressed=true]{border:2.5px solid var(--ink)}
+@media(max-width:360px){.sws{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ch h3{font-size:28px}.chh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:6px}
+.chh span{font-size:14px;color:var(--mut);white-space:nowrap}
+.st p{margin:4px 0 10px}.st .big{font-family:Caveat,cursive;font-size:46px;font-weight:700;line-height:1}
+.kv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;font-size:13px;color:var(--mut)}
+.kv b{display:block;font-size:18px;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:380px){.kv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.prm{display:flex;align-items:center;gap:10px;margin:10px 0}
+.prm i{width:22px;height:22px;border-radius:50%;flex:none}
+.prm input{flex:1;font:inherit;font-size:16px;min-height:44px;padding:8px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.b2{min-height:44px;padding:8px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);font-weight:700}
+.b2.pri{background:var(--btn);color:var(--btnI);border-color:var(--btn)}
+.b2.warn{color:var(--red);border-color:color-mix(in srgb,var(--red) 50%,var(--line))}
+</style>
+
+<style>
+nav.tabs{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;background:var(--card);border-top:1.5px solid var(--line);padding:6px 6px max(6px,env(safe-area-inset-bottom));z-index:5}
+nav.tabs div{display:flex;width:100%;max-width:520px}
+nav.tabs button{flex:1;border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:2px;min-height:52px;font-size:13px;font-weight:700;color:var(--mut);border-radius:12px}
+nav.tabs button[aria-current=page]{color:var(--ink);background:color-mix(in srgb,var(--heat) 12%,transparent)}
+nav.tabs svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<nav class="tabs" aria-label="Secciones"><div>
+  <button data-v="cal"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendario</button>
+  <button data-v="gra"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 16l4-5 4 3 6-8"/></svg>Gráficos</button>
+  <button data-v="est"><svg viewBox="0 0 24 24"><path d="M6 20V12M12 20V5M18 20v-6"/></svg>Estadísticas</button>
+  <button data-v="par"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>Parámetros</button>
+</div></nav>
+
+<style>
+.sheet{position:fixed;inset:0;z-index:10;display:flex;align-items:flex-end;justify-content:center}
+.sheet[hidden]{display:none}
+.scrim{position:absolute;inset:0;background:rgb(40 18 50/.45)}
+.panel{position:relative;width:100%;max-width:520px;max-height:92vh;overflow:auto;background:var(--card);border-radius:24px 24px 0 0;padding:20px 18px max(20px,env(safe-area-inset-bottom));animation:up .22s ease-out}
+@keyframes up{from{transform:translateY(40px);opacity:.4}}
+.panel h2{font-size:38px}.panel .date{color:var(--mut);margin:2px 0 10px;text-transform:capitalize}
+.reg{padding:12px 0;border-bottom:1.5px dashed var(--line)}
+.rh{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.rh label{font-weight:800}.rh output{font-family:Caveat,cursive;font-size:28px;font-weight:700;white-space:nowrap}
+.reg input[type=range]{width:100%;height:44px;accent-color:var(--c);margin:0}
+.nums{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);padding:0 4px}
+.scale{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);margin-top:2px}
+</style>
+<div class="sheet" id="sheet" hidden><div class="scrim" id="scrim"></div><div class="panel" role="dialog" aria-modal="true" id="panel"></div></div>
+
+<script>
+{
+const K='seguimiento-diario-v1';
+const COL=['#e0558f','#8e5ed6','#e8875f','#3f9e9a','#c254b8'];
+const P0=['Estado de ánimo','Nivel de energía','Calidad del sueño','Motivación','Editable 5'];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const key=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const parse=k=>{const[y,m,d]=k.split('-').map(Number);return new Date(y,m-1,d)};
+const addD=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
+const T=new Date();T.setHours(0,0,0,0);const TK=key(T);
+const fmt=n=>n==null?'—':n.toLocaleString('es-CL',{maximumFractionDigits:1});
+const lDate=k=>parse(k).toLocaleDateString('es-CL',{weekday:'long',day:'numeric',month:'long'});
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+const mName=d=>cap(d.toLocaleDateString('es-CL',{month:'long',year:'numeric'}));
+const mean=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:null;
+
+function sample(){
+  const e={};let s=11;const r=()=>(s=(s*16807)%2147483647)/2147483647;
+  for(let i=1;i<=55;i++){if(r()<.14)continue;const o={};
+    for(let j=0;j<5;j++){const v=5.6+2.3*Math.sin((i+j*4)/4.5)+(r()-.5)*3.2;o['p'+(j+1)]=Math.max(1,Math.min(10,Math.round(v)))}
+    e[key(addD(T,-i))]=o}
+  return e}
+let S=null;
+try{S=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(!S||!Array.isArray(S.params))S={params:P0.map((n,i)=>({id:'p'+(i+1),name:n})),entries:sample(),sample:true};
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+if(S.name&&!S.joined){S.joined=TK;save()}
+
+let view='cal',calM=new Date(T.getFullYear(),T.getMonth(),1),gMode='w',gRef=new Date(T),stMode='m',stRef=new Date(T),obs=[];
+const V=document.getElementById('view'),vt=document.getElementById('vt'),vs=document.getElementById('vs');
+const sheet=document.getElementById('sheet'),panel=document.getElementById('panel');
+const pc=i=>COL[i%COL.length];
+const dayAvg=e=>e?mean(S.params.map(p=>e[p.id]).filter(v=>v!=null)):null;
+
+const STG=[{n:0,t:'Durmiendo'},{n:1,t:'Conejo bebé',p:'despertarlo'},{n:3,t:'Conejo',p:'que crezca'},{n:7,t:'Con bufanda',p:'su bufanda'},{n:14,t:'Con lazo',p:'su lazo'},{n:21,t:'Con mochila',p:'su mochila'},{n:30,t:'Con corona',p:'su corona'}];
+function streak(){const t=!!S.entries[TK];let n=0,d=t?T:addD(T,-1);while(S.entries[key(d)]){n++;d=addD(d,-1)}return{n,t}}
+function stageOf(n){let i=0;STG.forEach((s,j)=>{if(n>=s.n)i=j});return i}
+function bunSvg(st){
+  const A=st>=2,g=A?{h:[322,232,72],b:[236,322,116,90],e1:[296,112,26,74,-14],e2:[352,122,24,70,16],i1:[296,116,11,52],i2:[352,126,10,48],t:[126,300,34],f1:[186,404,50,18],f2:[304,400,32,16],eye:[346,222],ck:[364,252],ns:[390,234]}
+    :{h:[318,250,80],b:[240,346,92,68],e1:[300,150,22,50,-14],e2:[350,158,20,48,16],i1:[300,154,9,34],i2:[350,162,8,32],t:[156,330,26],f1:[196,410,40,15],f2:[300,408,26,13],eye:[348,242],ck:[368,274],ns:[394,254]};
+  const el=(a,f)=>`<ellipse cx="${a[0]}" cy="${a[1]}" rx="${a[2]}" ry="${a[3]}"${a[4]!=null?` transform="rotate(${a[4]} ${a[0]} ${a[1]})"`:''}${f?` fill="${f}"`:''}/>`;
+  const [ex,ey]=g.eye,w=st<2?96:st===2?118:128;
+  let s=`<svg viewBox="60 10 370 440" width="${w}" class="${st?'awake':'sleep'}" aria-hidden="true"><g fill="#fff">${el(g.e1)}${el(g.e2)}<circle cx="${g.t[0]}" cy="${g.t[1]}" r="${g.t[2]}"/>${el(g.b)}</g>`;
+  if(st>=5)s+=`<g transform="rotate(-14 183 279)"><rect x="146" y="236" width="74" height="86" rx="24" fill="#8e5ed6"/><rect x="158" y="282" width="50" height="28" rx="10" fill="#a982e6"/></g><path d="M214 248Q262 270 262 330" stroke="#6f43b8" stroke-width="9" fill="none" stroke-linecap="round"/>`;
+  s+=`<g fill="#fff">${el(g.f1)}${el(g.f2)}</g>${el([g.i1[0],g.i1[1],g.i1[2],g.i1[3],g.e1[4]],'#f7b2d3')}${el([g.i2[0],g.i2[1],g.i2[2],g.i2[3],g.e2[4]],'#f7b2d3')}<circle cx="${g.h[0]}" cy="${g.h[1]}" r="${g.h[2]}" fill="#fff"/>`;
+  s+=st===0?`<path d="M${ex-11} ${ey}q11 9 22 0" stroke="#3b2347" stroke-width="4" fill="none" stroke-linecap="round"/><text x="382" y="150" font-family="Caveat,cursive" font-size="46" font-weight="700" fill="#9a5fd8">z</text><text x="404" y="110" font-family="Caveat,cursive" font-size="32" font-weight="700" fill="#9a5fd8">z</text>`
+    :`<circle cx="${ex}" cy="${ey}" r="${A?10:12}" fill="#3b2347"/><circle cx="${ex+3}" cy="${ey-4}" r="4" fill="#fff"/>`;
+  s+=`<circle cx="${g.ck[0]}" cy="${g.ck[1]}" r="${A?13:14}" fill="#f7a3c9" opacity=".85"/><ellipse cx="${g.ns[0]}" cy="${g.ns[1]}" rx="8" ry="6" fill="#e8559a"/>`;
+  if(st>=3)s+=`<path d="M270 274l-16 52 22 2 12-50z" fill="#d23f86"/><ellipse cx="306" cy="292" rx="60" ry="16" transform="rotate(24 306 292)" fill="#e8559a"/>`;
+  if(st>=4)s+=`<path d="M126 266l-28-18v36zM126 266l28-18v36z" fill="#9a5fd8"/><circle cx="126" cy="266" r="10" fill="#7b45c0"/>`;
+  if(st>=6)s+=`<path d="M288 172L292 122 310 146 326 112 342 146 360 122 364 172Z" fill="#f2c14e" stroke="#d9a22f" stroke-width="4" stroke-linejoin="round"/><circle cx="326" cy="150" r="7" fill="#e8559a"/>`;
+  return s+'</svg>'}
+function petCard(){
+  const {n,t}=streak(),st=stageOf(n),nx=STG[st+1],lo=STG[st].n,prog=nx?Math.round((n-lo)/(nx.n-lo)*100):100,left=nx?nx.n-n:0;
+  const next=nx?`Faltan ${left} ${left===1?'día':'días'} para ${nx.p}`:'¡Saltitos ya tiene todo su ropero!';
+  const hint=t?`Te registraste el ${T.toLocaleDateString('es-CL',{day:'numeric',month:'long'})}.`:n?'Registra hoy para no perder la racha.':'Registra hoy para despertar a Saltitos.';
+  return `<section class="card pet"><div class="stage">${bunSvg(st)}</div><div style="flex:1"><h2>${n?`Racha de ${n} ${n===1?'día':'días'}`:'Sin racha'}</h2><p>Saltitos: <b>${STG[st].t}</b></p><div class="pbar"><i style="width:${prog}%"></i></div><small>${next}</small><small>${hint}</small></div></section>`}
+function sized(st,attrs){return bunSvg(st).replace(/ width="\d+" class="\w+"/,' '+attrs)}
+function syncIcon(){
+  const st=stageOf(streak().n);
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f9b3d5"/><stop offset="1" stop-color="#a47be2"/></linearGradient></defs><rect width="512" height="512" rx="116" fill="url(#g)"/><ellipse cx="250" cy="448" rx="120" ry="16" fill="#5a2a78" opacity=".22"/>${sized(st,'x="30" y="20" width="440" height="440"')}</svg>`;
+  const l=document.querySelector('link[rel=icon]');if(l)l.href='data:image/svg+xml,'+encodeURIComponent(svg)}
+const CALC=[['lavanda','Lavanda','#b48ce8'],['rosado','Rosado','#f29cc4'],['celeste','Celeste','#82c6ee'],['menta','Menta','#86d6b6'],['durazno','Durazno','#f6b089'],['amarillo','Amarillo','#efcf68']];
+function applyTheme(){if(window.saltApply)saltApply(S.theme,S.cal)}
+function openSet(){
+  const cur=S.theme||'auto';
+  openSheet(`<h2>Ajustes</h2><p class="date">Personaliza Saltitos</p>${S.joined?`<p style="margin:4px 0 8px;padding:10px 14px;border-radius:14px;background:color-mix(in srgb,var(--heat) 24%,var(--card));font-weight:700;font-size:15px">${esc(joinTxt())}</p>`:''}<h3 style="font-size:28px;margin:10px 0 8px">Estilo</h3>
+  <div class="seg" role="group" aria-label="Estilo">${[['light','Claro'],['dark','Oscuro'],['auto','Automático']].map(([v,l])=>`<button data-t="${v}" aria-pressed="${cur===v}">${l}</button>`).join('')}</div>
+  <p class="empty-s" style="font-size:13px">Automático sigue el modo de tu celular.</p>
+  <h3 style="font-size:28px;margin:16px 0 8px">Color de la app</h3>
+  <div class="sws" role="group" aria-label="Color de la app">${CALC.map(([v,l,c])=>`<button data-c="${v}" aria-pressed="${(S.cal||'lavanda')===v}"><i style="background:${c}"></i>${l}</button>`).join('')}</div>
+  <div class="btns"><button class="b2 pri" id="cx" style="flex:1">Listo</button></div>`);
+  panel.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{S.theme=b.dataset.t;save();applyTheme();panel.querySelectorAll('[data-t]').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+  panel.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{S.cal=b.dataset.c;save();applyTheme();syncIcon();panel.querySelectorAll('[data-c]').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+  panel.querySelector('#cx').onclick=closeSheet}
+function joinTxt(){if(!S.joined)return '';const d=parse(S.joined),n=Math.round((T-d)/864e5),f=d.toLocaleDateString('es-CL',{day:'numeric',month:'long',year:'numeric'});return `Te uniste el ${f} · ${n<=0?'hoy':n===1?'hace 1 día':`hace ${n} días`}`}
+function toast(m){const d=document.createElement('div');d.className='toast';d.setAttribute('role','status');d.textContent=m;document.body.appendChild(d);setTimeout(()=>d.remove(),3200)}
+
+function bars(e){
+  return S.params.map((p,i)=>{const v=e&&e[p.id];
+    return `<div class="bar"><span title="${esc(p.name)}">${esc(p.name)}</span><div class="track"><i style="width:${v?v*10:0}%;background:${pc(i)}"></i></div><b>${v??'—'}</b></div>`}).join('')}
+
+function rCal(){
+  vt.textContent=S.name?'Hola, '+S.name:'Calendario';vs.textContent=S.name?'Calendario':'';
+  const y=calM.getFullYear(),m=calM.getMonth(),off=(new Date(y,m,1).getDay()+6)%7,n=new Date(y,m+1,0).getDate();
+  let c='';for(let i=0;i<off;i++)c+='<span class="day empty"></span>';
+  for(let d=1;d<=n;d++){const dt=new Date(y,m,d),k=key(dt),a=dayAvg(S.entries[k]),fut=dt>T;
+    c+=`<button class="day${k===TK?' today':''}${a>=6.5?' hi':''}" data-k="${k}" style="--a:${a?Math.round(a*9):0}%" ${fut?'disabled':''} aria-label="${esc(lDate(k))}${a?', promedio '+fmt(a):''}"><span>${d}</span>${a?`<small>${fmt(a)}</small>`:''}</button>`}
+  const te=S.entries[TK],nextOff=new Date(y,m+1,1)>T;
+  V.innerHTML=`${S.sample?'<p class="note">Mostrando datos de ejemplo para probar los gráficos. Se borran solos cuando guardes tu primer registro.</p>':''}
+  ${petCard()}
+  <section class="card"><div class="mnav"><button class="ib" id="pm" aria-label="Mes anterior">‹</button><h2>${esc(mName(calM))}</h2><button class="ib" id="nm" aria-label="Mes siguiente" ${nextOff?'disabled':''}>›</button></div>
+  <div class="wk">${['L','M','X','J','V','S','D'].map(d=>`<span>${d}</span>`).join('')}</div>
+  <div class="cal" style="margin-top:6px">${c}</div>
+  <div class="legend">Nivel 1<i></i>Nivel 10</div></section>
+  <button class="hoy" id="hoy">${te?'EDITAR REGISTRO':'REGISTRAR HOY'}</button>
+  <section class="card"><h2 style="font-size:30px">Resumen de hoy</h2>${te?bars(te):'<p class="empty-s">Todavía no registras el día de hoy. Toca “REGISTRAR HOY” para hacerlo.</p>'}</section>`;
+  V.querySelector('#pm').onclick=()=>{calM=new Date(y,m-1,1);render()};
+  V.querySelector('#nm').onclick=()=>{calM=new Date(y,m+1,1);render()};
+  V.querySelector('#hoy').onclick=()=>openReg(TK);
+  V.querySelectorAll('.day[data-k]').forEach(b=>b.onclick=()=>S.entries[b.dataset.k]?openSum(b.dataset.k):openReg(b.dataset.k));
+}
+
+function period(md,rf){
+  if(md==='y'){const y=rf.getFullYear(),o=[];for(let d=new Date(y,0,1);d.getFullYear()===y;d=addD(d,1))o.push(d);return o}
+  if(md==='w'){const s=addD(rf,-((rf.getDay()+6)%7));return[...Array(7)].map((_,i)=>addD(s,i))}
+  const y=rf.getFullYear(),m=rf.getMonth(),n=new Date(y,m+1,0).getDate();return[...Array(n)].map((_,i)=>new Date(y,m,i+1))}
+function shift(md,ds,dir){const a=ds[0];return md==='w'?addD(a,7*dir):md==='y'?new Date(a.getFullYear()+dir,0,1):new Date(a.getFullYear(),a.getMonth()+dir,1)}
+function pLab(md,ds){const a=ds[0],b=ds[ds.length-1],sm=d=>d.toLocaleDateString('es-CL',{month:'short'}).replace('.','');if(md==='y')return String(a.getFullYear());return md==='w'?`${a.getDate()} ${sm(a)} – ${b.getDate()} ${sm(b)}`:mName(a)}
+function rGra(){
+  vt.textContent='Gráficos';vs.textContent=gMode==='y'?'promedio por mes':'nivel 1–10 por día';
+  const ds=period(gMode,gRef),last=ds[ds.length-1];
+  const lab=pLab(gMode,ds);
+  V.innerHTML=`<div class="seg" role="group"><button data-m="w" aria-pressed="${gMode==='w'}">Semanal</button><button data-m="m" aria-pressed="${gMode==='m'}">Mensual</button><button data-m="y" aria-pressed="${gMode==='y'}">Anual</button></div>
+  <div class="mnav"><button class="ib" id="pp" aria-label="Anterior">‹</button><h2 style="font-size:28px">${esc(lab)}</h2><button class="ib" id="np" aria-label="Siguiente" ${last>=T?'disabled':''}>›</button></div>
+  ${S.params.map((p,i)=>{const v=ds.map(d=>S.entries[key(d)]?.[p.id]).filter(x=>x!=null);
+    return `<section class="card ch"><div class="chh"><h3 style="color:${pc(i)}">${esc(p.name)}</h3><span>Promedio ${fmt(mean(v))}</span></div><div class="fig"><svg data-i="${i}"></svg></div></section>`}).join('')}`;
+  V.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{gMode=b.dataset.m;render()});
+  V.querySelector('#pp').onclick=()=>{gRef=shift(gMode,ds,-1);render()};
+  V.querySelector('#np').onclick=()=>{const n=shift(gMode,ds,1);gRef=n>T?new Date(T):n;render()};
+  V.querySelectorAll('svg[data-i]').forEach(s=>{const i=+s.dataset.i,p=S.params[i];
+    const xs=gMode==='y'?[...Array(12)].map((_,m)=>new Date(ds[0].getFullYear(),m,1)):ds;
+    const ys=gMode==='y'?xs.map(mo=>mean(ds.filter(d=>d.getMonth()===mo.getMonth()).map(d=>S.entries[key(d)]?.[p.id]).filter(x=>x!=null))):ds.map(d=>S.entries[key(d)]?.[p.id]??null);
+    const draw=()=>chart(s,xs,ys,pc(i));
+    const ro=new ResizeObserver(draw);ro.observe(s);obs.push(ro)});
+}
+function chart(s,ds,vals,c){
+  const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+  const l=28,r=12,t=12,b=26,n=ds.length,X=i=>l+(n<2?0:i/(n-1))*(W-l-r),Y=v=>t+(10-v)/9*(H-t-b);
+  let g='';[1,5,10].forEach(v=>{g+=`<line x1="${l}" x2="${W-r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)" stroke-width="1.5"/><text x="${l-8}" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="var(--mut)">${v}</text>`});
+  const step=gMode==='w'?1:(W<340?10:5);
+  ds.forEach((d,i)=>{const dd=d.getDate();const show=gMode!=='m'||dd===1||dd%step===0;
+    if(show)g+=`<text x="${X(i)}" y="${H-6}" text-anchor="middle" font-size="12" fill="var(--mut)">${gMode==='w'?'LMXJVSD'[i]:gMode==='y'?'EFMAMJJASOND'[i]:dd}</text>`});
+  let path='',pen=false;vals.forEach((v,i)=>{if(v==null){pen=false;return}path+=(pen?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1);pen=true});
+  g+=`<path d="${path}" fill="none" stroke="${c}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>`;
+  vals.forEach((v,i)=>{if(v!=null)g+=`<circle cx="${X(i)}" cy="${Y(v)}" r="${gMode!=='m'?4.5:3}" fill="var(--card)" stroke="${c}" stroke-width="2"/>`});
+  if(!vals.some(v=>v!=null))g+=`<text x="${W/2}" y="${H/2}" text-anchor="middle" font-size="14" fill="var(--mut)">Sin registros en este período</text>`;
+  s.innerHTML=g;
+}
+
+function rEst(){
+  vt.textContent='Estadísticas';vs.textContent='';
+  const w=stMode==='w',ds=period(stMode,stRef),last=ds[ds.length-1],isNow=last>=T;
+  const prevDs=period(stMode,shift(stMode,ds,-1)),yr=stMode==='y';
+  const vals=(dd,id)=>dd.map(d=>({k:key(d),v:S.entries[key(d)]?.[id]})).filter(x=>x.v!=null);
+  const regs=ds.map(key).filter(k=>S.entries[k]);
+  let best=null;regs.forEach(k=>{const a=dayAvg(S.entries[k]);if(!best||a>best.a)best={k,a}});
+  const sn=streak().n,elapsed=ds.filter(d=>d<=T).length;
+  const shortD=k=>parse(k).toLocaleDateString('es-CL',{day:'numeric',month:'short'}).replace('.','');
+  const per=w?(isNow?'Esta semana':'Esa semana'):yr?(isNow?'Este año':'Ese año'):(isNow?'Este mes':'Ese mes'),vsL=w?'vs semana anterior':yr?'vs año anterior':'vs mes anterior',none=w?'Sin registros esta semana.':yr?'Sin registros este año.':'Sin registros este mes.';
+  V.innerHTML=`<div class="seg" role="group"><button data-m="w" aria-pressed="${w}">Semanal</button><button data-m="m" aria-pressed="${stMode==='m'}">Mensual</button><button data-m="y" aria-pressed="${yr}">Anual</button></div>
+  <div class="mnav"><button class="ib" id="pm" aria-label="Anterior">‹</button><h2 style="font-size:28px">${esc(pLab(stMode,ds))}</h2><button class="ib" id="nm" aria-label="Siguiente" ${isNow?'disabled':''}>›</button></div>
+  <section class="card"><div class="kv"><div>Días registrados<b>${regs.length} / ${elapsed}</b></div><div>Racha actual<b>${sn} ${sn===1?'día':'días'}</b></div><div>Mejor día<b>${best?esc(shortD(best.k)):'—'}</b></div><div>Promedio del día<b>${best?fmt(best.a):'—'}</b></div></div>${S.joined?`<p class="empty-s" style="margin-top:12px;font-size:14px">${esc(joinTxt())}</p>`:''}</section>
+  ${S.params.map((p,i)=>{const v=vals(ds,p.id),a=mean(v.map(x=>x.v)),pa=mean(vals(prevDs,p.id).map(x=>x.v));
+    if(!v.length)return `<section class="card st"><h3 style="font-size:28px;color:${pc(i)}">${esc(p.name)}</h3><p class="empty-s">${none}</p></section>`;
+    const mx=v.reduce((x,y)=>y.v>x.v?y:x),mn=v.reduce((x,y)=>y.v<x.v?y:x),df=pa==null?null:a-pa;
+    return `<section class="card st"><h3 style="font-size:28px;color:${pc(i)}">${esc(p.name)}</h3>
+    <p>${per} tu promedio de “${esc(p.name)}” fue de</p><div class="big">${fmt(a)}</div>
+    <div class="kv" style="margin-top:12px"><div>Máximo<b>${mx.v} · ${esc(shortD(mx.k))}</b></div><div>Mínimo<b>${mn.v} · ${esc(shortD(mn.k))}</b></div><div>Registros<b>${v.length}</b></div><div>${vsL}<b>${df==null?'—':(df>=0?'+':'')+fmt(df)}</b></div></div></section>`}).join('')}`;
+  V.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{stMode=b.dataset.m;stRef=new Date(T);render()});
+  V.querySelector('#pm').onclick=()=>{stRef=shift(stMode,ds,-1);render()};
+  V.querySelector('#nm').onclick=()=>{const nx=shift(stMode,ds,1);stRef=nx>T?new Date(T):nx;render()};
+}
+
+function rPar(){
+  vt.textContent='Parámetros';vs.textContent='';
+  V.innerHTML=`<section class="card"><h2 style="font-size:30px">Tu nombre</h2><div class="prm"><input class="nmi" id="pn-name" value="${esc(S.name||'')}" maxlength="24" aria-label="Cómo quieres que te digan" placeholder="Tu nombre o apodo"></div></section>
+  <section class="card"><h2 style="font-size:30px">Qué quieres seguir</h2><p class="empty-s">Ponle el nombre que quieras a cada parámetro. Se miden de nivel 1 a nivel 10.</p>
+  ${S.params.map((p,i)=>`<div class="prm"><i style="background:${pc(i)}"></i><input id="pn-${p.id}" data-i="${i}" value="${esc(p.name)}" maxlength="28" aria-label="Nombre del parámetro ${i+1}"></div>`).join('')}</section>`;
+  V.querySelector('#pn-name').oninput=e=>{const v=e.target.value.trim();if(v){S.name=v;save()}};
+  V.querySelectorAll('.prm input[data-i]').forEach(inp=>inp.oninput=()=>{S.params[+inp.dataset.i].name=inp.value.trim()||'Parámetro '+(+inp.dataset.i+1);save()});
+}
+
+function openSheet(h){panel.innerHTML=h;sheet.hidden=false;panel.querySelector('button,input')?.focus()}
+function closeSheet(){sheet.hidden=true;panel.innerHTML=''}
+document.getElementById('scrim').onclick=closeSheet;
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!sheet.hidden)closeSheet()});
+
+function openReg(k){
+  const e=S.entries[k]||{};
+  openSheet(`<h2>Registro diario</h2><p class="date">${esc(lDate(k))}</p>
+  ${S.params.map((p,i)=>{const v=e[p.id]??5;return `<div class="reg"><div class="rh"><label for="r-${p.id}">${esc(p.name)}</label><output id="o-${p.id}">Nivel ${v}</output></div>
+  <input type="range" min="1" max="10" step="1" value="${v}" id="r-${p.id}" data-id="${p.id}" style="--c:${pc(i)}">
+  <div class="nums">${[...Array(10)].map((_,j)=>`<span>${j+1}</span>`).join('')}</div><div class="scale"><span>1 · muy bajo</span><span>10 · muy alto</span></div></div>`}).join('')}
+  <div class="btns"><button class="b2 pri" id="sv" style="flex:1">Guardar</button><button class="b2" id="cx">Cancelar</button>${S.entries[k]&&!S.sample?'<button class="b2 warn" id="rm">Borrar día</button>':''}</div>`);
+  panel.querySelectorAll('input[type=range]').forEach(r=>r.oninput=()=>{panel.querySelector('#o-'+r.dataset.id).textContent='Nivel '+r.value});
+  panel.querySelector('#sv').onclick=()=>{const o={};panel.querySelectorAll('input[type=range]').forEach(r=>o[r.dataset.id]=+r.value);if(S.sample){S.entries={};S.sample=false}const b4=stageOf(streak().n);S.entries[k]=o;save();closeSheet();render();const af=stageOf(streak().n);if(af>b4)toast(af===1?'¡Saltitos despertó! Es un conejo bebé':af===2?'¡Saltitos creció!':'¡Saltitos ganó '+STG[af].p+'!')};
+  panel.querySelector('#cx').onclick=closeSheet;
+  const rm=panel.querySelector('#rm');if(rm)rm.onclick=()=>{delete S.entries[k];save();closeSheet();render()};
+}
+function openSum(k){
+  const a=dayAvg(S.entries[k]);
+  openSheet(`<h2>Resumen diario</h2><p class="date">${esc(lDate(k))} · promedio ${fmt(a)}</p>${bars(S.entries[k])}
+  <div class="btns"><button class="b2 pri" id="ed" style="flex:1">Editar</button><button class="b2" id="cx">Cerrar</button></div>`);
+  panel.querySelector('#ed').onclick=()=>openReg(k);panel.querySelector('#cx').onclick=closeSheet;
+}
+
+function render(){
+  obs.forEach(o=>o.disconnect());obs=[];syncIcon();
+  document.querySelectorAll('nav.tabs button').forEach(b=>b.dataset.v===view?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
+  ({cal:rCal,gra:rGra,est:rEst,par:rPar})[view]();
+}
+document.querySelectorAll('nav.tabs button').forEach(b=>b.onclick=()=>{view=b.dataset.v;window.scrollTo(0,0);render()});
+document.getElementById('gear').onclick=openSet;applyTheme();
+render();
+{const hp=document.querySelector('.hopper');
+  hp.innerHTML=`<div class="grow">${sized(1,'width="140" class="bun"')}</div><i class="shd"></i>`;
+  setTimeout(()=>{const g=hp.querySelector('.grow');if(g)g.innerHTML=sized(Math.max(2,stageOf(streak().n)),'width="140" class="bun"')},1800)}
+const sp=document.getElementById('splash'),hello=document.getElementById('hello'),hn=document.getElementById('hn');
+setTimeout(()=>{sp.classList.add('out');if(!S.name){hello.hidden=false;hn.focus()}},2700);
+document.getElementById('hf').addEventListener('submit',e=>{e.preventDefault();const v=hn.value.trim();
+  if(!v){document.getElementById('herr').textContent='Escribe cómo quieres que te digan.';hn.focus();return}
+  S.name=v;if(!S.joined)S.joined=TK;save();hello.hidden=true;view='cal';render()});
+}
+</script>
+</body>
+</html>
